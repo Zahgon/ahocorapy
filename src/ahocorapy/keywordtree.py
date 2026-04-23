@@ -82,7 +82,7 @@ class KeywordTree(object):
         '''
         Alias for the search_one method
         '''
-        return self.search_one(text)
+        pass
 
     def search_one(self, text):
         '''
@@ -93,11 +93,7 @@ class KeywordTree(object):
         @return: 2-Tuple with keyword and startindex in text.
                  Or None if no keyword was found in the text.
         '''
-        result_gen = self.search_all(text)
-        try:
-            return next(result_gen)
-        except StopIteration:
-            return None
+        pass
 
     def search_all(self, text):
         '''
